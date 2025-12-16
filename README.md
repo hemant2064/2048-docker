@@ -17,3 +17,4 @@ Containerization and Dockerfile implementation are done by me.
 docker build -t 2048-game .
 docker run -d -p 8080:80 2048-game
 
+# docker-2048-game
